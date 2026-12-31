@@ -1,16 +1,16 @@
 {
-	"name": "@submodules/mcp",
+	"name": "@submodules/effects",
 	"version": "0.0.0",
 	"private": false,
-	"description": "MCP server for fluently managing submodules for AI agents",
-	"homepage": "https://github.com/spencerbeggs/submodules/tree/main/packages/mcp/mcp#readme",
+	"description": "Core code for the effects package",
+	"homepage": "https://github.com/spencerbeggs/submodules/tree/main/packages/effects#readme",
 	"bugs": {
 		"url": "https://github.com/spencerbeggs/submodules/issues"
 	},
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/spencerbeggs/submodules.git",
-		"directory": "packages/mcp"
+		"directory": "packages/effects"
 	},
 	"license": "MIT",
 	"author": {
